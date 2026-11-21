@@ -1,6 +1,6 @@
 import React from 'react';
 import { Hero } from '../components/Hero';
-import { PromoShowcase } from '../components/PromoShowcase';
+import { MorningVisit } from '../components/MorningVisit';
 import { ComprehensiveFeatures } from '../components/ComprehensiveFeatures';
 import { Button } from '../components/Button';
 import { ArrowRightIcon } from '@heroicons/react/24/outline';
@@ -11,7 +11,7 @@ export const HomePage: React.FC = () => {
     <div>
       <Hero />
 
-      <PromoShowcase />
+      <MorningVisit />
 
       <ComprehensiveFeatures />
 
