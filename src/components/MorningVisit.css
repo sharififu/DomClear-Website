@@ -1,0 +1,94 @@
+.morning-visit {
+  background: #f7f5ef;
+  color: #192e43;
+  padding: clamp(3rem, 6vw, 6rem) clamp(1.25rem, 4vw, 3rem);
+  scroll-margin-top: 5rem;
+}
+
+.morning-visit__spread {
+  max-width: 72rem;
+  margin: auto;
+  display: grid;
+  grid-template-columns: minmax(0, .86fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(2.5rem, 6vw, 6rem);
+}
+
+.morning-visit__photo {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 928 / 1120;
+  object-fit: cover;
+  border-radius: 3px;
+}
+
+.morning-visit__eyebrow {
+  font-size: .75rem;
+  font-weight: 650;
+  text-transform: uppercase;
+  letter-spacing: .13em;
+  color: #426454;
+}
+
+.morning-visit h2 {
+  margin: .75rem 0 1rem;
+  font-size: clamp(2.8rem, 4.3vw, 4.1rem);
+  font-weight: 550;
+  letter-spacing: -.055em;
+  line-height: 1.02;
+}
+
+.morning-visit h2 em {
+  display: block;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: 400;
+  color: #335c48;
+}
+
+.morning-visit__intro, .morning-visit__description { color: #455462; line-height: 1.55; }
+.morning-visit__intro { max-width: 32rem; font-size: 1.05rem; }
+.morning-visit__tabs { display: flex; margin: 1.65rem 0 1.35rem; }
+.morning-visit__tabs button {
+  flex: 1;
+  text-align: left;
+  background: transparent;
+  color: #475662;
+  border-bottom: 2px solid #c9d0ca;
+  padding: .5rem .25rem .65rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+.morning-visit__tabs button:hover { background: #edeee7; }
+.morning-visit__tabs button[aria-selected="true"] { color: #224d38; border-color: currentColor; }
+.morning-visit__time { display: block; font: .8rem/1.6 ui-monospace, monospace; }
+.morning-visit h3 { font-size: 1.3rem; font-weight: 650; letter-spacing: -.025em; }
+.morning-visit__description { margin-top: .35rem; }
+.morning-visit dl { margin: 1rem 0 .75rem; border-block-end: 1px solid #cbd2ca; }
+.morning-visit dl div {
+  display: grid;
+  grid-template-columns: 7.75rem 1fr;
+  gap: .75rem;
+  padding: .65rem 0;
+  border-block-start: 1px solid #cbd2ca;
+  font-size: .9375rem;
+  line-height: 1.45;
+}
+.morning-visit dt { font-weight: 600; }
+.morning-visit a {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  min-height: 44px;
+  color: #315b94;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}
+.morning-visit a svg { width: 1rem; height: 1rem; }
+.morning-visit :focus-visible { outline: 3px solid #315b94; outline-offset: 3px; }
+
+@media (max-width: 48rem) {
+  .morning-visit__spread { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; max-width: 34rem; }
+  .morning-visit__photo { aspect-ratio: 2 / 1; object-position: center 51%; }
+  .morning-visit dl div { grid-template-columns: minmax(5.75rem, 28%) 1fr; }
+}
